@@ -1,5 +1,7 @@
 # Necesse - Spanish Translation (es)
 
+**English** | [Español](README.es.md)
+
 Community project dedicated to improving the Spanish localization of [Necesse](https://store.steampowered.com/app/1169040/Necesse/).
 
 ## About This Project
