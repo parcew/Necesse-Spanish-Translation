@@ -1,0 +1,61 @@
+name: Reportar un error de traducción
+description: Informa de errores o sugiere mejoras en la traducción al español.
+title: "[Translation] "
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por ayudar a mejorar la traducción de Necesse!
+
+        Este formulario es exclusivamente para problemas relacionados con la traducción al español.
+
+        Los bugs del juego y problemas técnicos deben reportarse directamente a los desarrolladores de Necesse.
+
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Necesse
+      placeholder: Ej. 1.4
+    validations:
+      required: true
+
+  - type: textarea
+    id: current_text
+    attributes:
+      label: Texto actual
+      description: Indica el texto que consideras incorrecto.
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggested_text
+    attributes:
+      label: Corrección sugerida
+      description: Indica cómo debería traducirse, si tienes alguna propuesta.
+    validations:
+      required: false
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Motivo
+      description: Explica brevemente el error o la mejora sugerida.
+    validations:
+      required: true
+
+  - type: input
+    id: translation_key
+    attributes:
+      label: Clave de traducción
+      description: Indica la clave del archivo es.lang, si la conoces.
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Capturas de pantalla
+      description: Adjunta imágenes que ayuden a comprender el contexto. Evita incluir información personal.
+    validations:
+      required: false
