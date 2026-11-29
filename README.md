@@ -1,4 +1,4 @@
-# Necesse - Spanish Translation (es)
+# Necesse — Spanish Translation (es)
 
 **English** | [Español](README.es.md)
 
