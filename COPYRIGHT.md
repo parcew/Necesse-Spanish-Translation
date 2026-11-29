@@ -2,7 +2,7 @@
 
 Necesse and its original content belong to their respective rights holders.
 
-This is a free, unofficial, community-driven translation project created with passion and dedication to improve the experience of Spanish-speaking players in both Spain and Latin America.
+This is a free, unofficial, community-driven translation project created with passion and dedication to improve the experience of Spanish-speaking players worldwide.
 
 Our community translation contributions are free to use, share, modify, and redistribute, to the extent permitted by the applicable rights holders.
 
