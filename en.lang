@@ -1670,6 +1670,8 @@ vampiresgift=Vampires Gift
 leatherdashers=Leather Dashers
 zephyrcharm=Zephyr Charm
 pheasantfeather=Pheasant Feather
+zephyrfan=Zephyr Fan
+thornwindfan=Thornwind Fan
 zephyrboots=Zephyr Boots
 windboots=Wind Boots
 hoverboots=Hover Boots
@@ -1772,6 +1774,8 @@ dragoneyes=Dragon Eyes
 corruptionincarnate=Corruption Incarnate
 spiritboard=Spirit Board
 guardianbracelet=Guardian Bracelet
+sanctuarybracelet=Sanctuary Bracelet
+aegisfan=Aegis Fan
 secondwindcharm=Second Wind Charm
 summonersbestiary=Summoner's Bestiary
 spiritgreaves=Spirit Greaves
@@ -2439,6 +2443,7 @@ frostset=Melee attacks slows and damages\nthe target for 15 damage over 5 second
 glacialhelmetset=Melee attacks shoot out an icicle
 glacialcircletset=Summon attacks slows target
 dryadset=When out of combat, gain up to 3 Barkskin stacks which grants 10 armor each, but lose 1 stack every time you're hit
+dryadhatset=All buffs and debuffs applied from glyphs last twice as long
 myceliumhoodset=Hold down [input=setability] to root you to the ground\nand gain +100% ranged attack speed
 myceliumscarfset=Each hit on enemies gives +0.5%\nmovement speed stacking up to 100
 agedchampionset1=Increases melee crit chance and gives resilience regen when at full health
@@ -2605,6 +2610,7 @@ essenceofdeathtip1=Life essences are converted to death essences
 essenceofdeathtip2=All glyphs created with death Essences have alternate effects
 spiritboardtip=Attacks apply 1 extra stack of Dryad Haunted
 guardianbracelettip=Greatly increases damage and movement speed for a short time after perfect blocking an attack
+sanctuarybracelettip=Perfect blocking an attack also greatly increases health regen for the same duration
 secondwindcharmtip1=Increases dash stacks by 1
 secondwindcharmtip2=Being hit while you have a Dash Cooldown refreshes your dash instantly
 summonersbestiarytip=Gain 5% increased summon damage for each different summon you have
@@ -2718,7 +2724,7 @@ emeraldstafftip2=[input=mouse2] Spend <value> life essence to cast an emerald gl
 emeraldstafftip3=Players and settlers will be buffed with crit chance while they stand inside the active emerald glyph
 emeraldstaffdeathessencetip1=[input=mouse1] Releases poisonous gas that generate death essence on hit
 emeraldstaffdeathessencetip2=[input=mouse2] Spend <value> death essence to cast a deadly emerald glyph on the ground
-emeraldstaffdeathessencetip3=Enemies standing inside the emerald glyph will take <fulldamage> damage over <duration> seconds
+emeraldstaffdeathessencetip3=Enemies standing inside the deadly emerald glyph will take <damage> damage every second
 topazstaffdeathessencetip1=[input=mouse1] Projectiles bounce off walls and have a chance to generate death essence on hit
 topazstafftip1=[input=mouse1] Projectiles bounce off walls and have a chance to generate life essence on hit
 topazstafftip2=[input=mouse2] Spend <value> life essence to cast a topaz glyph on the ground
@@ -2760,6 +2766,7 @@ iciclestafftip=Shoots rapid icicles.
 boxingglovetip=Doesn't hurt much, but has big knockback
 sprinttip=Equip and hold [input=trinketability] to sprint
 zephyrcharmtip=Increases stamina capacity by 50%
+pheasantfeathertip=Increases stamina regen by 50%
 zephyrbootstip=Sprint faster and longer
 windbootstip=Dash into a fast sprint
 ghostbootstip=Dash Safer and farther into a fast sprint
@@ -3534,6 +3541,7 @@ maxmanaflat=<mod> max mana
 
 lifeessencegain=<mod>% life essence gain chance
 lifeessenceduration=<mod>% life essence duration
+glyphduration=<mod>% glyph duration
 
 basehealthregen=<mod>% out of combat health regen
 basehealthregenflat=<mod> out of combat health regen
