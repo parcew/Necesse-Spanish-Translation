@@ -1670,8 +1670,8 @@ vampiresgift=Regalo vampírico
 leatherdashers=Botas de cuero veloces
 zephyrcharm=Amuleto de céfiro
 pheasantfeather=Pluma de faisán
-MISSING_TRANSLATION:zephyrfan=Zephyr Fan
-MISSING_TRANSLATION:thornwindfan=Thornwind Fan
+zephyrfan=Abanico de céfiro
+thornwindfan=Abanico de viento espinoso
 zephyrboots=Botas de céfiro
 windboots=Botas de viento
 hoverboots=Botas flotantes
@@ -1774,8 +1774,8 @@ dragoneyes=Ojos de dragón
 corruptionincarnate=Corrupción encarnada
 spiritboard=Tabla espiritual
 guardianbracelet=Brazalete de guardián
-MISSING_TRANSLATION:sanctuarybracelet=Sanctuary Bracelet
-MISSING_TRANSLATION:aegisfan=Aegis Fan
+sanctuarybracelet=Brazalete del santuario
+aegisfan=Abanico de égida
 secondwindcharm=Amuleto del segundo aliento
 summonersbestiary=Bestiario del invocador
 spiritgreaves=Botas espirituales
@@ -2443,7 +2443,7 @@ frostset=Los ataques cuerpo a cuerpo ralentizan\ny dañan al objetivo, causándo
 glacialhelmetset=Los ataques cuerpo a cuerpo disparan un carámbano
 glacialcircletset=Los ataques de las invocaciones ralentizan a los enemigos
 dryadset=Fuera de combate, obtienes hasta 3 acumulaciones de piel de corteza que otorgan 10 de armadura cada una, pero pierdes 1 acumulación cada vez que recibes un golpe
-MISSING_TRANSLATION:dryadhatset=All buffs and debuffs applied from glyphs last twice as long
+dryadhatset=Todos los efectos positivos y negativos aplicados por los glifos duran el doble
 myceliumhoodset=Mantén [input=setability] para enraizarte al suelo y obtener\nun 100% más de velocidad de ataque a distancia
 myceliumscarfset=Cada golpe a los enemigos otorga un 0,5% más\nde velocidad de movimiento, acumulable hasta 100 veces
 agedchampionset1=Aumenta la probabilidad de ataque crítico cuerpo a cuerpo y otorga regeneración de resiliencia cuando tienes la salud al máximo
@@ -2610,7 +2610,7 @@ essenceofdeathtip1=Las esencias de vida se convierten en esencias de muerte
 essenceofdeathtip2=Todos los glifos creados con esencias de muerte tienen efectos alternativos
 spiritboardtip=Los ataques aplican 1 acumulación adicional de "Atormentado por la dríada"
 guardianbracelettip=Aumenta enormemente el daño y la velocidad de movimiento durante un breve período después de bloquear perfectamente un ataque
-MISSING_TRANSLATION:sanctuarybracelettip=Perfect blocking an attack also greatly increases health regen for the same duration
+sanctuarybracelettip=Bloquear perfectamente un ataque también aumenta enormemente la regeneración de vida durante el mismo tiempo
 secondwindcharmtip1=Aumenta los impulsos acumulados en 1
 secondwindcharmtip2=Si recibes un golpe mientras se recarga el impulso, podrás volver a usarlo al instante
 summonersbestiarytip=Obtienes un 5% más de daño de invocación por cada invocación diferente que tengas
@@ -2724,7 +2724,7 @@ emeraldstafftip2=[input=mouse2] Consume <value> de esencia de vida para invocar 
 emeraldstafftip3=Jugadores y colonos recibirán una bonificación de probabilidad de ataque crítico mientras permanezcan dentro del glifo de esmeralda activo
 emeraldstaffdeathessencetip1=[input=mouse1] Libera gas venenoso que genera esencia de muerte al impactar
 emeraldstaffdeathessencetip2=[input=mouse2] Consume <value> de esencia de muerte para invocar un glifo de esmeralda mortal en el suelo
-MISSING_TRANSLATION:emeraldstaffdeathessencetip3=Enemies standing inside the deadly emerald glyph will take <damage> damage every second
+emeraldstaffdeathessencetip3=Los enemigos que permanezcan dentro del glifo de esmeralda mortal recibirán <damage> de daño cada segundo
 topazstaffdeathessencetip1=[input=mouse1] Los proyectiles rebotan en las paredes y tienen una probabilidad de generar esencia de muerte al impactar
 topazstafftip1=[input=mouse1] Los proyectiles rebotan en las paredes y tienen una probabilidad de generar esencia de vida al impactar
 topazstafftip2=[input=mouse2] Consume <value> de esencia de vida para invocar un glifo de topacio en el suelo
@@ -2766,7 +2766,7 @@ iciclestafftip=Dispara carámbanos veloces.
 boxingglovetip=No hace mucho daño, pero tiene un gran empuje
 sprinttip=Equípalo y mantén [input=trinketability] para correr
 zephyrcharmtip=Aumenta la capacidad de resistencia en un 50%
-MISSING_TRANSLATION:pheasantfeathertip=Increases stamina regen by 50%
+pheasantfeathertip=Aumenta la regeneración de resistencia en un 50%
 zephyrbootstip=Corres más rápido y durante más tiempo
 windbootstip=Te impulsas antes de correr a toda velocidad
 ghostbootstip=Te impulsas de forma más segura y más lejos antes de correr a toda velocidad
@@ -3542,7 +3542,7 @@ maxmanaflat=<mod> de maná máximo
 
 lifeessencegain=<mod>% de probabilidad de obtener esencia de vida
 lifeessenceduration=<mod>% de duración de la esencia de vida
-MISSING_TRANSLATION:glyphduration=<mod>% glyph duration
+glyphduration=<mod>% de duración de los glifos
 
 basehealthregen=<mod>% de regen. de vida fuera de combate
 basehealthregenflat=<mod> de regen. de vida fuera de combate
@@ -6876,8 +6876,8 @@ newworldcreativemode=Creativo
 newworldcreativemodedescription=Tienes acceso a todos los recursos.\n¡Deja volar tu creatividad y diviértete!
 newworldcreativemodeinfo=En estos mundos no se pueden desbloquear logros
 newworldselectworldtype=Elige el tipo de mundo
-supporterpackinstalled="Paquete de apoyo" activo <3
-pandadlcinstalled="Paquete de pandas" activo <3
+supporterpackinstalled=Paquete de apoyo activo <3
+pandadlcinstalled=Paquete de pandas activo <3
 
 // Logros y estadísticas
 achievementsandstats=Logros y estadísticas
