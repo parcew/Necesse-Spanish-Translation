@@ -7823,7 +7823,7 @@ pestwardentip=Invocado en las Cuevas Profundas del Pantano usando una <decayingl
 sageandgrittip=Se invocan en las Cuevas Profundas del Desierto usando las <dragonsouls> en el <templepedestal>
 fallenwizardtip=Se le enfrenta en el segundo piso del Templo del Desierto Profundo
 incursionsfallenaltartip=Fabrica un <fallenaltar> Altar corrupto e inserta una <gatewaytablet> para acceder a las incursiones
-ascendedwizardtip=Obtén <ascendedshard> mediante el Árbol de mejoras de incursión para fabricar la Tableta de Incursión Ascendida en la <fallenworkstation>
+ascendedwizardtip=Obtén <ascendedshard> mediante el árbol de mejoras de incursión para fabricar la tableta de incursión ascendida en la <fallenworkstation>
 
 [settingsui]
 front=Ajustes
@@ -8255,7 +8255,7 @@ upgradeyouraltar=Mejorar altar corrupto
 SAME_TRANSLATION:unknownperk=???
 cantplaceinincursions=No se puede colocar dentro de una incursión
 containsthefollowingperks=Contiene las siguientes mejoras:
-incursionperkdropstablet=Al desbloquear esta mejora por primera vez, recibes una Tableta de <biome> de nivel <tier>
+incursionperkdropstablet=Al desbloquear esta mejora por primera vez, recibes una tableta de <biome> de nivel <tier>
 
 [journal]
 displaynotifications=Mostrar notificaciones
