@@ -7775,11 +7775,11 @@ interactworkstation=Fabrica una <workstation> desde tu inventario, colócala con
 craftpickaxe=Fabrica un <pickaxe> en la <workstation> (requiere <logs>)
 gominingtitle=Hora de ir a minar
 craftanduseladder=Fabrica una <caveladder> en tu inventario, colócala y úsala para ir bajo tierra
-mineoreobj=Encuentra y extrae <count> <oreicon> menas. Puedes colocar <torchicon> antorchas con <key> para iluminar el área
-mineoremarker=Extrae <oreicon> menas pulsando <key> con tu <pickaxeicon> pico seleccionado
+mineoreobj=Encuentra y extrae <count> <oreicon> minerales. Puedes colocar <torchicon> antorchas con <key> para iluminar el área
+mineoremarker=Extrae <oreicon> minerales pulsando <key> con tu <pickaxeicon> pico seleccionado
 minestone=Mina <count> <stone> en total para una <forge>
-craftforge=Fabrica una <forge> en la <workstation>. Colócala y úsala para fundir <oreicon> menas y obtener <baricon> lingotes
-waitforge=Funde tus <oreicon> menas en la <forge> y recoge los <baricon> lingotes cuando estén listos
+craftforge=Fabrica una <forge> en la <workstation>. Colócala y úsala para fundir <oreicon> minerales y obtener <baricon> lingotes
+waitforge=Funde tus <oreicon> minerales en la <forge> y recoge los <baricon> lingotes cuando estén listos
 forgenote=Las forjas necesitan combustible. Al interactuar con la <forge>, coloca <logicon> leños en la ranura de combustible de la izquierda
 startsettlementttile=Fundando un asentamiento
 findflag=Encuentra una <settlementflag> en el <storagebox> dentro de la <eldericon> casa del anciano y colócala, o fabrica una en una <workstation>
@@ -8317,7 +8317,7 @@ capturecow=[item=rope] Captura una vaca usando una cuerda en el bosque
 defeatstabby=[mob=stabbybush] Derrota al arbusto apuñalador
 usemysteriousportal=[item=mysteriousportal] Usa un portal misterioso
 beatabear=[mob=grizzlybear] Vence a un oso
-mineorewithexplosive=[item=ironbomb] Extrae menas usando explosivos en las cuevas del bosque
+mineorewithexplosive=[item=ironbomb] Extrae minerales usando explosivos en las cuevas del bosque
 defeatcaveling=[mob=stonecaveling] Atrapa y derrota a un chaneque de piedra en las cuevas del bosque
 crafttungstenweapon=[item=tungstensword] Fabrica un arma de tungsteno
 craftlifeelixir=[item=lifeelixir] Fabrica un elixir de vida
