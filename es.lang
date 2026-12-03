@@ -554,7 +554,7 @@ piratecarpet=Alfombra pirata
 mossycarpet=Alfombra cubierta de musgo
 swampguardianpainting=Pintura del Guardián del Pantano
 sarcophagus=Sarcófago
-runebounddrum=Tambor de esclavo rúnico
+runebounddrum=Tambor de los rúnicos
 vulturedisplay=Expositor de buitre
 queeneggnest=Nido de huevos de la Reina
 woodenduck=Pato de madera
@@ -1090,7 +1090,7 @@ fountain=Fuente
 overgrownfountain=Fuente cubierta de maleza
 bloodfountain=Fuente de gárgola
 beetcavecroppler=Remolacha curiosa
-chieftainsthrone=Trono del Esclavo Rúnico Cacique
+chieftainsthrone=Trono del Cacique Rúnico
 frostbanner=Estandarte gélido
 largefrostbanner=Estandarte gélido grande
 dryadbanner=Estandarte de dríada
@@ -1582,7 +1582,7 @@ amethyststaff=Báculo de amatista
 rubystaff=Báculo de rubí
 emeraldstaff=Báculo de esmeralda
 topazstaff=Báculo de topacio
-runeboundscepter=Cetro de esclavo rúnico
+runeboundscepter=Cetro de los rúnicos
 dryadbarrage=Lluvia de dríada
 thesoulstorm=La tormenta de almas
 pyromancy=Piromancia
@@ -1924,17 +1924,17 @@ crystalboots=Botas de cristal
 arcanichelmet=Casco arcano
 arcanicchestplate=Pechera arcana
 arcanicboots=Botas arcanas
-runeboundcrown=Corona de esclavo rúnico
-runeboundcrownmask=Corona con máscara de esclavo rúnico
-runeboundskullhelmet=Casco de calavera de esclavo rúnico
-runeboundhelmet=Casco de esclavo rúnico
-runeboundhornhelmet=Casco de esclavo rúnico con cuernos
-runeboundhood=Capucha de esclavo rúnico
-runeboundbackbones=Columna vertebral de esclavo rúnico
-runeboundrobe=Túnica de esclavo rúnico
-runeboundbonesrobe=Túnica de huesos de esclavo rúnico
-runeboundleatherchest=Pechera de cuero de esclavo rúnico
-runeboundboots=Botas de esclavo rúnico
+runeboundcrown=Corona de los rúnicos
+runeboundcrownmask=Corona con máscara de los rúnicos
+runeboundskullhelmet=Casco de calavera de los rúnicos
+runeboundhelmet=Casco de los rúnicos
+runeboundhornhelmet=Casco con cuernos de los rúnicos
+runeboundhood=Capucha de los rúnicos
+runeboundbackbones=Columna vertebral de los rúnicos
+runeboundrobe=Túnica de los rúnicos
+runeboundbonesrobe=Túnica de huesos de los rúnicos
+runeboundleatherchest=Pechera de cuero de los rúnicos
+runeboundboots=Botas de los rúnicos
 arachnidhelmet=Casco arácnido
 arachnidchestplate=Pechera arácnida
 arachnidlegs=Patas arácnidas
@@ -2327,7 +2327,7 @@ exoticseeds=Semillas exóticas
 grizzlylunch=Almuerzo de oso pardo
 squeakytoy=Juguete chillón
 steelboat=Bote de acero
-runeboundboat=Bote de esclavo rúnico
+runeboundboat=Bote de los rúnicos
 magicstilts=Zancos mágicos
 petrock=Piedra mascota
 demonheart=Corazón de demonio
@@ -2442,7 +2442,7 @@ spiderset=Los ataques envenenan al objetivo,\ncausándole 10 puntos de daño\ndu
 frostset=Los ataques cuerpo a cuerpo ralentizan\ny dañan al objetivo, causándole 15 puntos de daño\ndurante 5 segundos
 glacialhelmetset=Los ataques cuerpo a cuerpo disparan un carámbano
 glacialcircletset=Los ataques de las invocaciones ralentizan a los enemigos
-dryadset=Fuera de combate, obtienes hasta 3 acumulaciones de piel de corteza que otorgan 10 de armadura cada una, pero pierdes 1 acumulación cada vez que recibes un golpe
+dryadset=Fuera de combate, obtienes hasta 3 acumulaciones de "Piel de corteza" que otorgan 10 de armadura cada una, pero pierdes 1 acumulación cada vez que recibes un golpe
 dryadhatset=Todos los efectos positivos y negativos aplicados por los glifos duran el doble
 myceliumhoodset=Mantén [input=setability] para enraizarte al suelo y obtener\nun 100% más de velocidad de ataque a distancia
 myceliumscarfset=Cada golpe a los enemigos otorga un 0,5% más\nde velocidad de movimiento, acumulable hasta 100 veces
@@ -2474,8 +2474,8 @@ rubyorangetext=Invocaciones adicionales del conjunto de rubí: +<summoncount>. D
 sapphireset=Pulsa [input=setability] para aumentar la obtención de resiliencia en un 250% durante 5 segundos
 emeraldset=Infliges un 50% más de daño mágico, pero también recibes un 25% más de daño
 newarcanicset1=Pulsa [input=setability] para entrar en sobrecarga
-newarcanicset2=Mientras estás en estado de sobrecarga, drenas el 0,75% de tu maná máximo por segundo, pero también ganas 2 acumulaciones de maná sobrecargado por cada punto de maná perdido
-newarcanicset3=Cuando alcanzas <value> acumulaciones de maná sobrecargado, disparas un poderoso rayo a los enemigos cercanos
+newarcanicset2=Mientras estás en estado de sobrecarga, drenas el 0,75% de tu maná máximo por segundo, pero también ganas 2 acumulaciones de "Maná sobrecargado" por cada punto de maná perdido
+newarcanicset3=Cuando alcanzas <value> acumulaciones de "Maná sobrecargado", disparas un poderoso rayo a los enemigos cercanos
 deepfrostset=Un arco fantasmal te seguirá y disparará proyectiles cuando uses armas a distancia
 cryowitchrobesset=Pulsa [input=setability] para encerrarte en hielo mientras cargas una nova de escarcha que congela a todas las criaturas no humanas en un área amplia
 supportersetbonus=¡Brilla!
@@ -2488,12 +2488,12 @@ soldierhelmetset=Obtienes una bonificación acumulable de frenesí al matar a un
 soldiercapset=Al matar a un enemigo, los proyectiles de las armas a distancia rebotan hacia otros enemigos
 thiefset1=Obtienes una probabilidad de robar monedas al golpear a un enemigo
 thiefset2=Pulsa [input=setability] para lanzar un puñado de monedas a los enemigos
-makeshiftset=Causar o recibir daño puede otorgarte acumulaciones de Retoque rápido
-makeshiftmeleeset=Pulsa [input=setability] para gastar una acumulación de Retoque rápido e impulsarte hacia adelante, dañando a los enemigos en tu camino
-makeshiftrangedset=Pulsa [input=setability] para gastar una acumulación de Retoque rápido y colocar una torreta temporal que dispara a los enemigos cercanos
-makeshiftmagicset=Pulsa [input=setability] para gastar una acumulación de Retoque rápido y colocar una torreta de arco temporal que lanza descargas a los enemigos cercanos y a otras torretas de arco
-makeshiftsummonset1=Pulsa [input=setability] para gastar todas tus acumulaciones de Retoque rápido, invocando un compañero robot por un tiempo corto
-makeshiftsummonset2=El compañero robot se hace más fuerte por cada acumulación de Retoque rápido gastada (máximo de 5) y consume al instante las nuevas acumulaciones
+makeshiftset=Causar o recibir daño puede otorgarte acumulaciones de "Retoque rápido"
+makeshiftmeleeset=Pulsa [input=setability] para gastar una acumulación de "Retoque rápido" e impulsarte hacia adelante, dañando a los enemigos en tu camino
+makeshiftrangedset=Pulsa [input=setability] para gastar una acumulación de "Retoque rápido" y colocar una torreta temporal que dispara a los enemigos cercanos
+makeshiftmagicset=Pulsa [input=setability] para gastar una acumulación de "Retoque rápido" y colocar una torreta de arco temporal que lanza descargas a los enemigos cercanos y a otras torretas de arco
+makeshiftsummonset1=Pulsa [input=setability] para gastar todas tus acumulaciones de "Retoque rápido", invocando un compañero robot por un tiempo corto
+makeshiftsummonset2=El compañero robot se hace más fuerte por cada acumulación de "Retoque rápido" gastada (máximo de 5) y consume al instante las nuevas acumulaciones
 supportersetwarning=Solo puede ser equipado por los propietarios del DLC de paquete de apoyo a Necesse
 supporterset=Gracias por apoyar a Necesse <3
 stealthbaskettip=¡Quédate completamente inmóvil durante 2 segundos para volverte invisible!
@@ -2865,7 +2865,7 @@ captorsshortbowtip1=[input=mouse1] Dispara <amount> flechas a corta distancia
 captorsshortbowtip2=[input=mouse2] Lanza una red que captura a los enemigos más pequeños al impactar
 dryadhauntweapontip=Aplica <value> acumulaciones de "Atormentado por la dríada" a los objetivos golpeados. Al llegar a 10 acumulaciones, invoca un espíritu dríada que inmoviliza a los enemigos durante un corto período de tiempo
 dryadgreathammertip=Inflige el mayor daño en el segundo nivel de carga
-dryadbowtip=Las hojas más pequeñas buscan objetivos cercanos que tengan los efectos de "Atormentado por la dríada" mientras atacas
+dryadbowtip=Al atacar, las hojas más pequeñas buscan objetivos cercanos afectados por "Atormentado por la dríada"
 dryadbarragetip=Acumula una descarga que lanza más proyectiles cuanto más se cargue
 dryadbranchtip1=Canaliza para invocar <count> bebés dríada cada <seconds> segundos, hasta un máximo de <max>
 dryadbranchtip2=Todos los bebés dríada desaparecen cuando dejas de canalizar
@@ -2874,7 +2874,7 @@ barkbladetip2=Mantén [input=mouse2] para cargar un ataque secundario
 barkbladetip3=Media carga lanza una oleada de proyectiles, mientras que una carga completa potencia los ataques primarios
 thesoulstormtip=[input=mouse1] Conjura un rayo espiritual que genera 1 alma al golpear a un enemigo
 thesoulstormsecondarytip=[input=mouse2] Consume todas tus almas para crear una tormenta de almas
-perfectstormtip=[input=mouse2] Restaura el 40% de maná faltante instantáneamente e imbuye a "La tormenta perfecta" con rayos
+perfectstormtip=[input=mouse2] Restaura al instante el 40% del maná que te falta y carga "La tormenta perfecta" de electricidad
 abyssalwarhorntip=Invoca un fantasma torpe con un conjunto de armadura
 agedchampionswordtip=Se potencia cuando su portador tiene la salud al máximo
 ascendedstafftip=Canaliza para controlar un haz vertical de poder puro
@@ -2945,7 +2945,7 @@ strengthpot=Aumenta el daño cuerpo a cuerpo en un 10%
 rangerpot=Aumenta el daño a distancia en un 10%
 wisdompot=Aumenta el daño mágico en un 10%
 minionpot=Aumenta en 1 el máximo de invocaciones
-knockbackpot=Aumenta el empuje
+knockbackpot=Aumenta el empuje infligido
 rapidpot=Aumenta la velocidad de los proyectiles
 greaterrapidpot=Aumenta notablemente la velocidad de los proyectiles
 accuracypot=Aumenta la probabilidad de ataque crítico
@@ -3062,15 +3062,15 @@ evilsevent=Invoca a una poderosa criatura
 royaleggtip1=Invoca a una criatura espeluznante
 royaleggtip2=Se debe usar en las cuevas de la tundra
 royaleggtip3=*Revisa su lista de fobias*
-voidcallertip1=Invoca a "El Mago del Vacío"
+voidcallertip1=Invoca al Mago del Vacío
 voidcallertip2=Se debe usar en la arena de la mazmorra
-boneofferingtip1=Se usa para retar a "El Esclavo Rúnico Cacique"
-boneofferingtip2=Se puede usar en las cuevas de llanuras
+boneofferingtip1=Se usa para retar al Cacique Rúnico
+boneofferingtip2=Se puede usar en las cuevas de las llanuras
 spikedfossiltip1=Invoca a una poderosa bestia reptante
 spikedfossiltip2=Se debe usar en las cuevas del pantano
 ancientstatuetip1=Invoca a una criatura ancestral
 ancientstatuetip2=Se debe usar en el bioma del desierto
-messageinabottletip1=Rómpelo para retar a "El Capitán Pirata"
+messageinabottletip1=Rómpelo para retar al Capitán Pirata
 messageinabottletip2=Se debe usar en una aldea pirata
 shadowgatetip1=Invoca a un poderoso fantasma
 reapersummontip=Se debe usar en las cuevas profundas del bosque
@@ -3156,9 +3156,9 @@ upgradestationtip=Se usa para mejorar armas, armaduras y tabletas de portal
 salvagestationtip=Se usa para reciclar armas, armaduras y tabletas de portal no deseadas y obtener fragmentos de mejora
 transmutationstationtip=Se usa para transmutar esencias, fragmentos y polvo
 alchemytabletip=Se usa para elaborar poderosas pociones
-altardusttip=Se usa para mejorar el Árbol de mejoras de incursión\nen el Altar corrupto
-alchemyshardtip=Se usa para mejorar pociones\nen la "Mesa de alquimia corrupta"
-upgradeshardtip=Se usa para mejorar equipamiento\nen la "Estación de mejora"
+altardusttip=Se usa para mejorar el árbol de mejoras de incursión\nen el altar corrupto
+alchemyshardtip=Se usa para mejorar pociones\nen la mesa de alquimia corrupta
+upgradeshardtip=Se usa para mejorar equipamiento\nen la estación de mejora
 ascendedshardtip=Un misterioso fragmento que solo se obtiene en las incursiones más desafiantes
 ascendedtablettip1=Esta tableta late con una potencia increíble, deformando el espacio que la rodea
 ascendedtablettip2=Aún no sabes lo que es, pero sientes que hay poderosas recompensas al final
@@ -3194,9 +3194,9 @@ storedseeds=Semillas guardadas: <items>
 fireworkrockettip=Se puede lanzar con la mano o con un dispensador
 storedammo=Munición guardada: <items>
 tabletboxtip=Permite guardar las tabletas de portal recogidas
-rclickopentip=Pulsa [input=-99] para mirar en su interior
-rclickinvopentip=Pulsa [input=-99] dentro del inventario para mirar en su interior
-rclickinvrenametip=Pulsa [input=-99] dentro del inventario para cambiarle el nombre
+rclickopentip=Pulsa [input=-99] para abrir
+rclickinvopentip=Pulsa [input=-99] en el inventario para abrir
+rclickinvrenametip=Pulsa [input=-99] en el inventario para cambiarle el nombre
 rclickinvopenerror=Debe estar dentro de tu inventario
 christmaspresenttip=¿Qué podría haber dentro?
 usetoopentip=Úsalo para mirar en su interior
@@ -3510,7 +3510,7 @@ magiccritdamage=<mod>% de daño crítico mágico
 summoncritdamage=<mod>% de daño crítico de invocación
 armorpen=<mod>% de penetración de armadura
 armorpenflat=<mod> de penetración de armadura
-knockbackout=<mod>% de empuje
+knockbackout=<mod>% de empuje infligido
 
 speed=<mod>% de velocidad de movimiento
 speedflat=<mod> de velocidad de movimiento
@@ -3830,9 +3830,9 @@ stabbybush=Arbusto apuñalador
 bashybush=Arbusto machacador
 SAME_TRANSLATION:mosquito=Mosquito
 mosquitoegg=Huevo de mosquito
-runeboundbrute=Esclavo rúnico bruto
-runeboundshaman=Esclavo rúnico chamán
-runeboundtrapper=Esclavo rúnico trampero
+runeboundbrute=Bruto rúnico
+runeboundshaman=Chamán rúnico
+runeboundtrapper=Trampero rúnico
 bonewalker=Caminante huesudo
 forestspector=Espectro del bosque
 dryadsentinel=Centinela dríada
@@ -3960,7 +3960,7 @@ portalminion=Esbirro del portal
 queenspider=La Reina Araña
 spiderhatchling=Cría de araña
 voidwizard=El Mago del Vacío
-chieftain=El Esclavo Rúnico Cacique
+chieftain=El Cacique Rúnico
 chieftaingauntletspawnerportal=Portal del desafío
 crone=Bruja anciana
 piratecaptain=El Capitán Pirata
@@ -4011,7 +4011,7 @@ corruptedreaper=El Segador corrupto
 
 // Misceláneos
 woodboat=Bote de madera
-runeboundboat=Bote de esclavo rúnico
+runeboundboat=Bote de los rúnicos
 minecart=Carro minero
 sawblade=Hoja de sierra
 lifeessencefollower=Esencia de vida
@@ -4306,7 +4306,7 @@ bedoutside=Mi cama está fuera
 SAME_TRANSLATION:foodsimple=Simple
 foodfine=Fino
 SAME_TRANSLATION:foodgourmet=Gourmet
-foodmood=Me comí un plato <quality>
+foodmood=Me comí un plato de calidad "<quality>"
 nofoodmood=No he comido últimamente
 dietsame=Mi dieta no ha sido variada en absoluto
 dietslightly=Mi dieta ha sido ligeramente variada
@@ -4331,7 +4331,7 @@ qualitygood=Buena
 qualityimpressive=Impresionante
 qualitywonderful=Maravillosa
 qualityunrivaled=Inigualable
-qolcomposition=<adjective> calidad de vida
+qolcomposition=calidad de vida "<adjective>"
 qolmessage=Tengo una <qualityoflife>
 qoldecrease=La calidad de vida de <name> disminuirá con el tiempo
 qolstay=La calidad de vida de <name> se mantendrá igual con el tiempo
@@ -4353,15 +4353,15 @@ moodtalkto=Habla con el colono para más información
 onstrike=Estoy en huelga porque no estoy feliz
 onstrikehungry=Estoy en huelga porque tengo hambre
 onstrikerecreation=Estoy en huelga porque me falta recreación
-tradertip=Completa el desafío de "Llanuras - Cuevas" del diario para poder reclutar
-animalkeepertip=Derrota a "El Mago del Vacío" para poder reclutar
+tradertip=Completa el desafío de la sección "Llanuras - Cuevas" del diario para poder reclutar a este colono
+animalkeepertip=Derrota al Mago del Vacío para poder reclutar
 foundinvillagetip=Se encuentra en las aldeas
 huntertip=Se encuentra cazando en las islas que no tienen aldeas
 magetip=Se encuentra en las aldeas o en la mazmorra
-piratetip=Derrota a "El Capitán Pirata"
+piratetip=Derrota al Capitán Pirata
 stylisttip=Se encuentra en las aldeas o en las islas pirata
-explorertip=Se encuentra en las cuevas del desierto después de derrotar a "El Mago del Vacío"
-minertip=Se encuentra en las cuevas después de derrotar a "El Guardián del Mal"
+explorertip=Se encuentra en las cuevas del desierto después de derrotar al Mago del Vacío
+minertip=Se encuentra en las cuevas después de derrotar al Guardián del Mal
 travelingarrive=§a<mob> está llegando a "<settlement>"
 travelingleave=§a<mob> se está marchando de "<settlement>"
 defname=Asentamiento del bioma de <biome>
@@ -4376,7 +4376,7 @@ brokenarmor=Armadura rota
 teleportsickness=Enfermedad del teletransporte
 voidsetcooldown=Enfriamiento: Conjunto del vacío
 dashcooldown=Enfriamiento: Impulso
-lifelinecooldown="Línea vital" usada recientemente
+lifelinecooldown=Línea vital usada recientemente
 webpotionslow=Lentitud de la poción de telaraña
 spidervenom=Veneno de araña
 necroticpoison=Veneno necrótico
@@ -4387,11 +4387,11 @@ snowcovered=¡La nieve te cubre!
 freezing=Congelación
 frostburn=Quemadura helada
 frostslow=Lentitud helada
-sandknifewound=Herida de la "Navaja de las arenas"
+sandknifewound=Herida de la navaja de las arenas
 haunted=Embrujado
 emeraldpoison=Veneno esmeralda
 ivypoison=Veneno de hiedra
-spidercharmpoison=Veneno del "Amuleto arácnido"
+spidercharmpoison=Veneno del amuleto arácnido
 slimepoison=Veneno de slime
 starbarrier=Barrera estelar
 crushingdarkness=Oscuridad aplastante
@@ -4404,29 +4404,29 @@ summonedmob=Criatura invocada
 movespeedburst=Estallido de velocidad
 settlementflag=Bandera de asentamiento cercana
 campfire=Hoguera cercana
-runichatcooldown=Enfriamiento: "Sombrero rúnico"
+runichatcooldown=Enfriamiento: Sombrero rúnico
 runicempowerment=Empoderamiento rúnico
-guardianshellcooldown=Enfriamiento: "Coraza del guardián"
-guardianshellactive="Coraza del guardián" activa
-necroticsoulskullcooldown=Enfriamiento: "Calavera de alma necrótica"
+guardianshellcooldown=Enfriamiento: Coraza del guardián
+guardianshellactive=Coraza del guardián activa
+necroticsoulskullcooldown=Enfriamiento: Calavera de alma necrótica
 reborn=Renacido
 phoenixsetcooldown=Enfriamiento: Conjunto de fénix
 gunslingersetcooldown=Enfriamiento: Conjunto de pistolero
 ancientfossilsetcooldown=Enfriamiento: Conjunto de fósil ancestral
 ancientfossilactive=Conjunto de fósil ancestral activo
 ancestorsetcooldown=Enfriamiento: Conjunto ancestral
-myceliumscarfactive=Acumulaciones: "Bufanda de micelio"
+myceliumscarfactive=Acumulaciones: Bufanda de micelio
 slimedomeactive=Domo de slime activo
 nightsteelactive=Conjunto de acero sombrío activo
 bloodplatecowlactive=Regeneración de vida duplicada
 sapphireactive=¡Obtención de resiliencia aumentada en un 250%!
 sapphiresetcooldown=Enfriamiento: Conjunto de zafiro
-bloodclaw=Cargas de la "Garra sangrienta"
+bloodclaw=Cargas de la garra sangrienta
 bloodstonering=Regeneración de vida aumentada en 4 por segundo
 bloodgrimoiredebuff=El "Grimorio sangriento" te ralentiza y te marca
-bloodgrimoirecooldown=Enfriamiento: "Grimorio sangriento"
-thecrimsonskycooldown=Enfriamiento: "El cielo carmesí"
-ravenbeakspearcooldown=Enfriamiento: "Lanza de pico de cuervo"
+bloodgrimoirecooldown=Enfriamiento: Grimorio sangriento
+thecrimsonskycooldown=Enfriamiento: El cielo carmesí
+ravenbeakspearcooldown=Enfriamiento: Lanza de pico de cuervo
 slimesetcooldown=Enfriamiento: Conjunto de slime
 nightsteelsetcooldown=Enfriamiento: Conjunto de acero sombrío
 spideritesetcooldown=Enfriamiento: Conjunto de aracnita
@@ -4452,14 +4452,14 @@ amethystglyph=Glifo de amatista
 emeraldglyph=Glifo de esmeralda
 topazglyph=Glifo de topacio
 summonedwillothewisp=Fuego fatuo invocado
-captorsshortbowcooldown=Enfriamiento: "Arco corto del captor"
+captorsshortbowcooldown=Enfriamiento: Arco corto del captor
 netted=¡No puedes moverte!
 barkskin=Piel de corteza
 agedchampionprowess=Destreza del campeón envejecido
 bullseye=Disparo certero
 parrybucklerparried=Desviado
-barkbladeenhanced="Hoja de corteza" mejorada
-guardianbracelet=Bonificación del "Brazalete de guardián"
+barkbladeenhanced=Hoja de corteza mejorada
+guardianbracelet=Bonificación del brazalete de guardián
 dryadhaunted=Atormentado por la dríada
 dryadpossessed=Poseído por la dríada
 spirithaunted=¡Los espíritus te están ralentizando!
@@ -4478,11 +4478,11 @@ roosterpolymorph=Transformado
 frogpolymorph=Transformado
 turtlepolymorph=Transformado
 secondbosswatching=Una presencia observa desde un costado
-godmode="Modo Dios" activado
+godmode=Modo Dios activado
 frenzy=Frenesí
 thiefthrowcooldown=Enfriamiento: lanzamiento de monedas del conjunto de ladrón
-perfectstorm=Castigas a tus enemigos al golpearlos con "La tormenta perfecta"
-perfectstormabilitycooldown=Enfriamiento: "La tormenta perfecta"
+perfectstorm=Al golpear con "La tormenta perfecta", descargas rayos sobre tus enemigos
+perfectstormabilitycooldown=Enfriamiento: La tormenta perfecta
 soldierfrenzy=¡Siente el fragor de la batalla!
 summonedghostlybow=Arco fantasmal invocado
 summonedlocust=Langosta invocada
@@ -4507,8 +4507,8 @@ soulless=Sin alma
 soulrestored=Alma restaurada
 reapersravager=Devastador del Segador
 venomburster=Estallido venenoso
-cryocannoncooldown=Enfriamiento: "Criocañón"
-venomburstercooldown=Enfriamiento: "Estallido venenoso"
+cryocannoncooldown=Enfriamiento: Criocañón
+venomburstercooldown=Enfriamiento: Estallido venenoso
 frostbite=Mordedura de escarcha
 heartbroken=Corazón roto
 lovestruck=Enamoramiento
@@ -4794,7 +4794,7 @@ voidapp3=Un <attacker> fue más veloz que <victim>
 piratecap1=La tripulación de <attacker> rodeó a <victim>
 piratecap2=<attacker> le reventó la cara a <victim>
 piratecap3=<attacker> protegió su tesoro de <victim>
-piratecap4=<attacker> destrozó a <victim> con su cañón
+piratecap4=<attacker> y su cañón fueron demasiado para <victim>
 cavespider1=Una <attacker> destrozó a <victim>
 cavespider2=Una <attacker> clavó sus enormes colmillos en <victim>
 cavespider3=Una <attacker> devoró a <victim> aún con vida
@@ -4808,7 +4808,7 @@ mosquito3=Un <attacker> le chupó a <victim> hasta la última gota de sangre
 bonewalker1=Un <attacker> deshuesó a <victim>
 bonewalker2=Un <attacker> le hizo temblar los huesos a <victim>
 bonewalker3=<victim> no fue rival para el poder triturahuesos de un <attacker>
-runebound1=Las runas ya le habían revelado a un <attacker> el destino de <victim>
+runebound1=Un <attacker> sabía que el destino de <victim> estaba escrito en runas
 runebound2=Esta es la última vez que <victim> se mete con un <attacker>
 runebound3=Los ancestros de un <attacker> han sido honrados por la muerte de <victim>
 forestspector1=El alma de <victim> fue reclamada por un <attacker>
@@ -4920,9 +4920,9 @@ too_easy_desc=Mata a un jefe en menos de 30 segundos
 headhunter=Cazatalentos
 headhunter_desc=Recluta a tu primer colono
 rematch=Revancha
-rematch_desc=Derrota a "El Mago Caído"
+rematch_desc=Derrota al Mago Caído
 defeat_pirate=Varado
-defeat_pirate_desc=Derrota a "El Capitán Pirata"
+defeat_pirate_desc=Derrota al Capitán Pirata
 grave_digger=Excavador de tumbas
 grave_digger_desc=Encuentra una lápida y desentiérrala
 equip_ability=¡Mírame!
@@ -4932,7 +4932,7 @@ demolition_expert_desc=Mata a un enemigo con una bomba
 complete_incursion=Llévalo al siguiente nivel
 complete_incursion_desc=Completa una incursión
 master_of_sun_and_moon=Maestro del Sol y la Luna
-master_of_sun_and_moon_desc=Derrota a "El Campeón de la Luz Solar" y a "La Bailarina de la Luz de Luna" en el nivel 5 o superior
+master_of_sun_and_moon_desc=Derrota al Campeón de la Luz Solar y a la Bailarina de la Luz de Luna en el nivel 5 o superior
 teamwork=Trabajo en equipo
 teamwork_desc=Haz que un colono se una a tu grupo de aventura
 empowered=Empoderado
@@ -4948,7 +4948,7 @@ hot_tub_desc=Nada en lava bajo los efectos de la resistencia al fuego
 adventure_begins=¡La aventura comienza!
 adventure_begins_desc_new=Alcanza el primer gran objetivo de la historia
 dodge_this=¡Esquiva esto!
-dodge_this_desc=Derrota a "El Mago Caído" mientras 5 dragones caídos sigan vivos
+dodge_this_desc=Derrota al Mago Caído mientras 5 dragones caídos sigan vivos
 secret_service=Servicio secreto
 secret_service_desc=Ten solo 2 guardias en tu grupo de aventura, cada uno con gafas de sol, un blazer y zapatos de vestir
 home_alone=Solo en casa
@@ -5037,10 +5037,10 @@ connectmap=Cargando mapa... <percent>%
 
 [personalities]
 personalitiesheader=Personalidades:
-perqollevel=Por cada nivel de calidad de vida <quality> o superior:
-atqolrange=Con calidad de vida entre <low> y <high>:
-atqolonly=Con calidad de vida <quality>:
-atqolorbetter=Con calidad de vida <quality> o superior:
+perqollevel=Por cada nivel de calidad de vida "<quality>" o superior:
+atqolrange=Con calidad de vida entre "<low>" y "<high>":
+atqolonly=Con calidad de vida "<quality>":
+atqolorbetter=Con calidad de vida "<quality>" o superior:
 currentbonus=Bonificación actual:
 nobonus=Sin bonificación
 elder=Anciano del asentamiento
@@ -5070,8 +5070,8 @@ glyphmaniac_desc=<name> se comió una vez un cristal extraño y desde entonces i
 glyphmaniac_current=Frecuencia actual:
 glyphmaniac_effect=Cada <value> segundos
 inspiring=Inspirador
-inspiring_desc=¡<name> es simplemente lo mejor! Durante un tiempo, aumentará la felicidad de los colonos con los que hable. La bonificación empieza en <value> de felicidad y aumenta un <percent> por cada nivel de calidad de vida que tenga
-inspiring_effect=<value> de aumento de felicidad
+inspiring_desc=¡<name> es simplemente lo mejor! Aumentará temporalmente la felicidad de los colonos con los que hable. La bonificación inicial de felicidad es de <value> y aumenta según su calidad de vida (<percent> por nivel)
+inspiring_effect=<value> de felicidad
 inspiringreceived=Hace poco tuve una conversación realmente inspiradora
 warrior=Guerrero
 warrior_desc=<name> lleva peleando desde su infancia. Con los años, cambió los puños por espadas y ahora destaca en el combate cuerpo a cuerpo. Recibirá bonificaciones según su nivel de calidad de vida
@@ -5087,7 +5087,7 @@ potionseller_desc=<name> siempre prepara una poción de más para quien la neces
 potionsellercurrent=Pociones disponibles en la tienda: <number>
 snackmaster=Maestro de los aperitivos
 snackmaster_desc=<name> siempre lleva algún aperitivo en los bolsillos, ¡y le encanta compartir! De vez en cuando lanzará comida a otros colonos cercanos. Al principio lo hará cada <time>, y la frecuencia aumentará un <percent> por cada nivel de calidad de vida. Lanzará comida de calidad "Simple" con una calidad de vida "<simple>", de calidad "Fino" con "<fine>" y de calidad "Gourmet" con "<gourmet>"
-snackmaster_effect=Lanza comida de calidad <quality> cada <time>
+snackmaster_effect=Lanza comida de calidad "<quality>" cada <time>
 furnitureenthusiast=Entusiasta de <type>
 furnitureenthusiast_desc=A <name> le encanta el aroma fresco de <type> por las mañanas. Recibirá una bonificación de felicidad cuando tenga muchos muebles de <type> en su habitación
 nopreferedfurniture=No tengo muebles de <type> en mi habitación
@@ -5845,14 +5845,14 @@ aspiringhero_voidwizard3=Puede que, después de todo, lleves un caballero dentro
 
 aspiringhero_chieftain1=¡Una pelea contra <mob1> en persona!
 aspiringhero_chieftain2=Te envidio, <name>, suena a una batalla gloriosa :heart:
-aspiringhero_chieftain3=Pero has de saber una cosa: los Esclavos Rúnicos no olvidarán esto
+aspiringhero_chieftain3=Pero debes saber una cosa: los rúnicos no olvidarán esto
 aspiringhero_chieftain4=¡Puede que <mob2> aún vaya por ti!
 
 aspiringhero_piratecaptain1="¡YAARGH, he perdido mi pata de palo! ¡Ahora camino escorado!"
 aspiringhero_piratecaptain2=Seguro que eso es lo que dijo <mob> cuando le ganaste, ¿verdad, <name>? :heart:
 aspiringhero_piratecaptain3=Por cierto, ¿no lo he visto por nuestro asentamiento?
 
-aspiringhero_thecursedcrone1=¿Estaba corrompiendo todas las **Cuevas profundas de las Llanuras**?
+aspiringhero_thecursedcrone1=¿Estaba corrompiendo todas las **cuevas profundas de las llanuras**?
 aspiringhero_thecursedcrone2=Sabía que <mob> estaba loca, pero esto era una locura...
 aspiringhero_thecursedcrone3=Me alegro de que la detuvieras, <name> :heart:
 
@@ -6011,7 +6011,7 @@ quietcompassionate_visitbiometip3=Y estaría genial que trajeras un **Banco** o 
 quietcompassionate_visitbiomelocationfound1=<name>, aquí mismo está bien :heart:
 quietcompassionate_visitbiomelocationfound2=Coloca algo donde podamos sentarnos y te lo contaré todo
 
-quietcompassionate_visitbiomesittingdownchat1=A <friendname>, con quien tenía una buena amistad, le encantaba este lugar...
+quietcompassionate_visitbiomesittingdownchat1=A mi amigo <friendname> le encantaba este lugar...
 quietcompassionate_visitbiomesittingdownchat2=Las adorables liebres de las nieves, je, lanzarnos bolas de nieve...
 quietcompassionate_visitbiomesittingdownchat3=Y las luciérnagas... :heart:
 
@@ -7018,7 +7018,7 @@ eldertip15=Si el juego te parece demasiado fácil o demasiado difícil, siempre 
 elderhelpbutton=Explícame algo
 elderpicktopic=¿Sobre qué tema te gustaría saber?
 eldercrafting=Fabricación
-eldercraftingtip=Todos los objetos con la etiqueta "Material de fabricación" se usan en alguna receta.\nUsa el apartado de fabricación de tu inventario para recetas sencillas.\nPara fabricar objetos más avanzados, utiliza estaciones de fabricación como la "Mesa de trabajo" o el yunque.\nUsa el filtro de fabricación de tu inventario para buscar recetas específicas.\n\nColoca un material de fabricación en la ranura de abajo para ver las recetas posibles.
+eldercraftingtip=Todos los objetos con la etiqueta "Material de fabricación" se usan en alguna receta.\nUsa el apartado de fabricación de tu inventario para recetas sencillas.\nPara fabricar objetos más avanzados, utiliza estaciones de fabricación como la mesa de trabajo o el yunque.\nUsa el filtro de fabricación de tu inventario para buscar recetas específicas.\n\nColoca un material de fabricación en la ranura de abajo para ver las recetas posibles.
 eldertrading=Comercio
 eldertradingtipnew=Te encontrarás con comerciantes en las aldeas mientras exploras.\nTienen objetos aleatorios de su profesión que podrían querer comprar o vender.\nLos comerciantes de una misma profesión pueden tener distintos objetos y precios.\nPuedes iniciar un asentamiento para tener siempre cerca a comerciantes específicos.
 elderobjects=Objetos
@@ -7115,7 +7115,7 @@ enchainedhelpme=¡Ayúdame a quitarme estas cadenas!
 magewantenchant=Estoy buscando encantar un objeto
 mageenchant=Encantar
 mageconfirm=¡Encantar!
-mageenchanttip=¡Coloca un objeto en la ranura y pulsa "¡Encantar!" para obtener un encantamiento o maldición aleatorio!
+mageenchanttip=¡Coloca un objeto en la ranura y pulsa "¡Encantar!" para obtener un encantamiento o una maldición al azar!
 mageenchantbiastip2=Una mayor felicidad y calidad de vida incrementan las probabilidades de recibir mejores encantamientos
 magecost=Costo:
 pirategiveup=De acuerdo, me has derrotado. ¡Ahora sácame de aquí!
@@ -7180,8 +7180,8 @@ enchantingscrollwrongtype=El objeto "<item>" no se puede encantar con <enchantme
 usepersonalityscroll=Usar <item>
 personalityscrolltitle=Personalidades de <settler>
 personalityscrollpick=Elige una personalidad para reemplazarla por:
-personalityscrollcantreplace=No se puede reemplazar por <personality>
-personalityscrollalreadyhas=<settler> ya tiene la personalidad <personality>
+personalityscrollcantreplace=No se puede reemplazar por "<personality>"
+personalityscrollalreadyhas=<settler> ya tiene la personalidad "<personality>"
 shippingchesttip=Los comerciantes de tu asentamiento harán misiones automáticamente para vender los objetos colocados en este cofre
 shippingcheststartwhenabove=Los comerciantes iniciarán una misión cuando el cofre contenga al menos esta cantidad de pilas de objetos:
 shippingchestvalue=Valor actual:
@@ -7598,7 +7598,7 @@ creativegodmodesetting=Modo Dios
 creativehostilespawnsetting=Generar criaturas hostiles
 creativemsgenabled=activó
 creativemsgdisabled=desactivó
-creativemobaimsg=§i<player> <action> la inteligencia de las criaturas
+creativemobaimsg=§i<player> <action> la IA de las criaturas
 creativehostilemobspawningmsg=§i<player> <action> la aparición de criaturas hostiles
 creativecansettlersdiemsg=§i<player> <action> la muerte permanente de los colonos
 creativedifficultymsg=§i<player> cambió la dificultad del juego a "<difficulty>"
@@ -7607,11 +7607,11 @@ creativeraidfrequencymsg=§i<player> cambió la frecuencia de los saqueos a "<fr
 creativedisabledwheninventoryhidden=Desactivado cuando el inventario está oculto
 creativesurvivalmodemsg=§i<player> <action> el modo supervivencia
 creativeplayerhungermsg=§i<player> <action> el hambre de los jugadores
-creativemobaiisdisabled=La inteligencia de las criaturas está desactivada
-creativedisablemobaisetting=Activar la inteligencia de las criaturas
+creativemobaiisdisabled=La IA de las criaturas está desactivada
+creativedisablemobaisetting=Activar la IA de las criaturas
 creativeworldbackedupmessage=§hSe creó una copia de seguridad del mundo "<worldname>". Puedes usarla para restaurar el mundo al estado anterior a activar el modo creativo
 creativecharacterbackedupmessage=§hSe creó una copia de seguridad de tu personaje "<character>"
-creativetogglegodmode=Activar/Desactivar "Modo Dios"
+creativetogglegodmode=Activar/Desactivar Modo Dios
 creativetoggleinventory=Activar/Desactivar inventario
 creativetogglecreativemenu=Activar/Desactivar menú del modo creativo
 creativeyoudonothavepermission=§6¡No tienes permiso para realizar ajustes en el modo creativo!
@@ -7719,8 +7719,8 @@ praisethemoonspeak1=¡Alabada sea la luna, hijo mío!
 praisethemoonspeak2=¡Y báñate en el brillo de su luz!
 praisethemoonspeakfailed=No pasa nada...
 praisethemooninteracttip1=Contemplar el sol
-praisethemooninteracttip2=no es más que una pálida comparación
-praisethemooninteracttip3=con la luna.
+praisethemooninteracttip2=palidece en comparación
+praisethemooninteracttip3=con contemplar la luna.
 praisethemooninteracttip4=Pues ¿puede haber verdadera luz
 praisethemooninteracttip5=sin la oscuridad?
 SAME_TRANSLATION:freyastatueplaque1="Freya"
@@ -7756,9 +7756,9 @@ netcritter=Atrapar un ejemplar de <mob> con una red
 
 [objectives]
 gettingstartedtitle=Primeros pasos
-choptree=Tala un <treeicon> Árbol usando tu <woodaxe>
-hittree=Acércate y golpea un <treeicon> Árbol con tu <axeicon> Hacha pulsando <key>
-findtree=Encuentra un <treeicon> Árbol y tálalo
+choptree=Tala un <treeicon> árbol con tu <woodaxe>
+hittree=Acércate y golpea un <treeicon> árbol con tu <axeicon> hacha pulsando <key>
+findtree=Encuentra un <treeicon> árbol y tálalo
 invcrafttorch=Abre tu inventario y fabrica una <torch>
 openinv=Pulsa <key> para abrir tu inventario
 crafttorch=Fabrica una <torch> en el menú de fabricación
@@ -7775,14 +7775,14 @@ interactworkstation=Fabrica una <workstation> desde tu inventario, colócala con
 craftpickaxe=Fabrica un <pickaxe> en la <workstation> (requiere <logs>)
 gominingtitle=Hora de ir a minar
 craftanduseladder=Fabrica una <caveladder> en tu inventario, colócala y úsala para ir bajo tierra
-mineoreobj=Encuentra y mina <count> <oreicon> Minerales. Puedes poner <torchicon> Antorchas con <key> para iluminar el área
-mineoremarker=Mina <oreicon> Minerales pulsando <key> con tu <pickaxeicon> Pico seleccionado
+mineoreobj=Encuentra y extrae <count> <oreicon> menas. Puedes colocar <torchicon> antorchas con <key> para iluminar el área
+mineoremarker=Extrae <oreicon> menas pulsando <key> con tu <pickaxeicon> pico seleccionado
 minestone=Mina <count> <stone> en total para una <forge>
-craftforge=Fabrica una <forge> en la <workstation>. Colócala y úsala para fundir <oreicon> Minerales en <baricon> Lingotes
-waitforge=Funde tus <oreicon> Minerales en la <forge> y recoge los <baricon> Lingotes cuando estén listos
-forgenote=Las forjas necesitan combustible. Al interactuar con la <forge>, coloca <logicon> Leños en la ranura de combustible de la izquierda
+craftforge=Fabrica una <forge> en la <workstation>. Colócala y úsala para fundir <oreicon> menas y obtener <baricon> lingotes
+waitforge=Funde tus <oreicon> menas en la <forge> y recoge los <baricon> lingotes cuando estén listos
+forgenote=Las forjas necesitan combustible. Al interactuar con la <forge>, coloca <logicon> leños en la ranura de combustible de la izquierda
 startsettlementttile=Fundando un asentamiento
-findflag=Encuentra una <settlementflag> en el <storagebox> dentro de la <eldericon> Casa del Anciano y colócala, o fabrica una en una <workstation>
+findflag=Encuentra una <settlementflag> en el <storagebox> dentro de la <eldericon> casa del anciano y colócala, o fabrica una en una <workstation>
 opensettlement=Abre el menú del asentamiento interactuando con la <settlementflag> o pulsando <key> dentro del asentamiento
 takeflag=Toma la <settlementflag> del <storagebox>
 useflag=Pulsa <key> para usar <settlementflag>
@@ -7792,37 +7792,37 @@ settlementtip3=Cuando termines de echar un vistazo, pulsa <key> para volver a ce
 exploringtitle=Explorando Necesse
 openjournalobj=Abre tu Diario del aventurero para ver lo que has descubierto hasta ahora
 openjournal=Haz clic aquí para abrir el Diario del aventurero
-completechallenge=Completa cualquier desafío de la entrada del Diario "Bosque - Cuevas"
+completechallenge=Completa cualquier desafío de la sección "Bosque - Cuevas" del diario
 majorobjective=Objetivo principal
 startcompleted1=¡Felicidades! Has completado los primeros objetivos del tutorial de Necesse.
 startcompleted2=A continuación viene un objetivo principal, que suele requerir tiempo de preparación para completarlo.
 startcompleted3=¡Siéntete libre de descubrir el mundo de Necesse a tu propio ritmo!
 recruitsettlertitle=Reclutando colonos
-recruitsettler=Recluta un <settlericon> Colono que visite tu asentamiento o recluta uno en una aldea
-nearbysettler=Recluta un <settlericon> Colono
-assignbedtosettler=Asigna una <bedicon> Cama a tu nuevo <settlericon> Colono
+recruitsettler=Recluta un <settlericon> colono que visite tu asentamiento o recluta uno en una aldea
+nearbysettler=Recluta un <settlericon> colono
+assignbedtosettler=Asigna una <bedicon> cama a tu nuevo <settlericon> colono
 opensettlementmenu=Pulsa <key> para abrir el menú del asentamiento
 clickonsettlersbutton=Haz clic en el botón "Colonos"
 assigntobed=Pulsa "Asignar una cama"
-addchesttosettlementstorage=Añade un <chesticons> Cofre al almacenamiento del asentamiento
-selectachest=Interactúa con un <chesticons> Cofre
-addtosettlementstorage=Añade un <chesticons> Cofre al almacenamiento del asentamiento
-putfoodinsettlementstorage=Pon <foodicons> Comida en un Cofre del almacenamiento del asentamiento
+addchesttosettlementstorage=Añade un <chesticons> cofre al almacenamiento del asentamiento
+selectachest=Interactúa con un <chesticons> cofre
+addtosettlementstorage=Añade un <chesticons> cofre al almacenamiento del asentamiento
+putfoodinsettlementstorage=Pon <foodicons> comida en un cofre añadido al almacenamiento del asentamiento
 defeatmob=Derrota a <mob>
 evilsprotectortip=Invocado de noche usando un <mysteriousportal>
-queenspidertip=Invocada en las Cuevas de la Tundra destruyendo o usando un <royalegg>
+queenspidertip=Invocada en las cuevas de la tundra destruyendo o usando un <royalegg>
 voidwizardtip=Se le enfrenta en el segundo piso de la Mazmorra del Vacío. Puedes encontrar la Mazmorra fabricando un <dungeonmap>
-chieftaintip=Se le enfrenta en las Cuevas de las Llanuras usando una <boneoffering> en el <chieftainspedestal>
-swampguardiantip=Invocado en las Cuevas del Pantano usando un <spikedfossil>
-ancientvulturetip=Invocado en las Cuevas del Desierto destruyendo o usando una <ancientstatue>
-piratecaptaintip=Encontrado en las Aldeas Piratas. Puedes encontrar una Aldea Pirata fabricando un <piratemap>
-reapertip=Invocado en las Cuevas Profundas del Bosque usando una <shadowgate>
-cryoqueentip=Invocada en las Cuevas Profundas de la Tundra usando una <icecrown>
-thecursedcronetip=Se le enfrenta en la Arena de Juegos de las Cuevas Profundas de las Llanuras
-pestwardentip=Invocado en las Cuevas Profundas del Pantano usando una <decayingleaf>
-sageandgrittip=Se invocan en las Cuevas Profundas del Desierto usando las <dragonsouls> en el <templepedestal>
-fallenwizardtip=Se le enfrenta en el segundo piso del Templo del Desierto Profundo
-incursionsfallenaltartip=Fabrica un <fallenaltar> Altar corrupto e inserta una <gatewaytablet> para acceder a las incursiones
+chieftaintip=Se le enfrenta en las cuevas de las llanuras usando una <boneoffering> en el <chieftainspedestal>
+swampguardiantip=Invocado en las cuevas del pantano usando un <spikedfossil>
+ancientvulturetip=Invocado en las cuevas del desierto destruyendo o usando una <ancientstatue>
+piratecaptaintip=Se encuentra en las aldeas piratas. Puedes encontrar una fabricando un <piratemap>
+reapertip=Invocado en las cuevas profundas del bosque usando una <shadowgate>
+cryoqueentip=Invocada en las cuevas profundas de la tundra usando una <icecrown>
+thecursedcronetip=Se le enfrenta en la arena de juegos de las cuevas profundas de las llanuras
+pestwardentip=Invocado en las cuevas profundas del pantano usando una <decayingleaf>
+sageandgrittip=Se invocan en las cuevas profundas del desierto usando las <dragonsouls> en el <templepedestal>
+fallenwizardtip=Se le enfrenta en el segundo piso del templo del desierto profundo
+incursionsfallenaltartip=Fabrica un <fallenaltar> altar corrupto e inserta una <gatewaytablet> para acceder a las incursiones
 ascendedwizardtip=Obtén <ascendedshard> mediante el árbol de mejoras de incursión para fabricar la tableta de incursión ascendida en la <fallenworkstation>
 
 [settingsui]
@@ -7923,7 +7923,7 @@ mouseandkeyboard=Ratón y teclado
 restoredefaultbind=Restaurar tecla predet.: <bind>
 restoredefaultbindall=Restaurar valores predeterminados
 restoredefaultbindalltooltip=Restaura todas las teclas a sus valores predeterminados.
-hdrhackwarning=Hemos detectado que usas un monitor con el HDR habilitado. Debido a un error con OpenGL en Windows, la opción de pantalla sin bordes se comportará como si fuera una pantalla completa normal.
+hdrhackwarning=Hemos detectado que usas un monitor con el HDR habilitado. Debido a un error con OpenGL en Windows, la opción "Ventana sin bordes" se comportará como si fuera una pantalla completa normal.
 
 [stats]
 filter=Filtros:
@@ -7956,7 +7956,7 @@ items_bought=Objetos comprados
 items_enchanted=Objetos encantados
 items_upgraded=Objetos mejorados
 items_salvaged=Objetos reciclados
-items_obtained=Objetos únicos obtenidos
+items_obtained=Objetos distintos obtenidos
 show_item_list=Mostrar lista de objetos
 show_items_all=Todos
 show_items_obtained=Obtenidos
@@ -8314,44 +8314,44 @@ challengecompleted=Has completado el desafío "<challenge>" en la sección "<jou
 challengerewardavail=Una nueva recompensa está disponible en la sección "<journal>" de tu [[Diario del aventurero]]
 killzombies=[mob=zombie] Mata a 25 zombis en el bosque
 capturecow=[item=rope] Captura una vaca usando una cuerda en el bosque
-defeatstabby=[mob=stabbybush] Derrota al "Arbusto apuñalador"
+defeatstabby=[mob=stabbybush] Derrota al arbusto apuñalador
 usemysteriousportal=[item=mysteriousportal] Usa un portal misterioso
 beatabear=[mob=grizzlybear] Vence a un oso
-mineorewithexplosive=[item=ironbomb] Extrae minerales usando explosivos en las cuevas del bosque
+mineorewithexplosive=[item=ironbomb] Extrae menas usando explosivos en las cuevas del bosque
 defeatcaveling=[mob=stonecaveling] Atrapa y derrota a un chaneque de piedra en las cuevas del bosque
 crafttungstenweapon=[item=tungstensword] Fabrica un arma de tungsteno
-craftlifeelixir=[item=lifeelixir] Fabrica un "Elixir de vida"
+craftlifeelixir=[item=lifeelixir] Fabrica un elixir de vida
 plantlemontree=[item=lemon] Planta un limonero
-craftraspberryjuice=[item=raspberryjuice] Fabrica un poco de jugo de frambuesa
+craftraspberryjuice=[item=raspberryjuice] Prepara un poco de jugo de frambuesa
 smackleafpiles=[item=leafpile] Golpea 20 montones de hojas
 capturebee=[item=net] Captura una abeja con una red en las llanuras
 breakrunicboulder=[item=runicboulder] Rompe 3 rocas rúnicas
 equiprunicset=[item=runicchestplate] Equípate un conjunto de armadura rúnica completo
-fellthechieftain=[mob=chieftain] Derrota a "El Esclavo Rúnico Cacique"
+fellthechieftain=[mob=chieftain] Derrota al Cacique Rúnico
 craftdryadweapon=[item=dryadgreathammer] Fabrica un arma de dríada en el yunque
 possessedbyforestspector=[mob=forestspector] Déjate poseer por completo por un espectro del bosque
-wintictactoevscrone=[mob=thecursedcrone] Derrota a "La Bruja Maldita" en su propio juego
-catchicefish=[item=icefish] Atrapa un "Pez de hielo"
+wintictactoevscrone=[mob=thecursedcrone] Derrota a la Bruja Maldita en su propio juego
+catchicefish=[item=icefish] Atrapa un pez de hielo
 pickupsnowballs=[item=snowball] Destruye montones de nieve para recoger 25 bolas de nieve
-findweticicle=[item=weticicle] Encuentra el "Carámbano húmedo"
+findweticicle=[item=weticicle] Encuentra el carámbano húmedo
 equipfrostset=[item=frostchestplate] Fabrica y equipa un conjunto completo de armadura escarchada
 impalejavelins=[item=icejavelin] Empala al mismo enemigo 5 veces usando jabalinas heladas en las cuevas de la tundra
-destroyroyalegg=[item=royalegg] Destruye un "Huevo real"
+destroyroyalegg=[item=royalegg] Destruye un huevo real
 walkondeepice=[item=spikedboots] Camina sobre hielo profundo sin resbalar
-obtainlandscaping=[item=landscapingstation] Obtén una "Estación de paisajismo"
+obtainlandscaping=[item=landscapingstation] Obtén una estación de paisajismo
 severalpotionbuffs=[item=battlepotion] Ten 5 o más bonificaciones de pociones activas en las cuevas de la tundra
-craftroastedfrogleg=[item=roastedfrogleg] Fabrica una "Pata de rana asada"
+craftroastedfrogleg=[item=roastedfrogleg] Prepara una pata de rana asada
 pickupswamplarvae=[item=swamplarva] Destruye la hierba para recoger 10 larvas pantanosas
 gathermushrooms=[item=mushroom] Reúne 30 hongos en el pantano
 cutswampthorns=[item=thorns] Corta 200 espinas en las cuevas del pantano
 craftivytool=[item=ivypickaxe] Fabrica un hacha, pico o pala de hiedra
 partyinswampcaves=[mob=human] Explora las cuevas del pantano con 2 o más colonos en tu grupo de aventura
 enchantandequipset=[item=enchantingscroll] Equipa un conjunto de armadura completamente encantado mientras exploras las cuevas del pantano
-craftdecayingleaf=[item=decayingleaf] Fabrica una "Hoja en descomposición"
+craftdecayingleaf=[item=decayingleaf] Fabrica una hoja en descomposición
 cutswampcobweb=[item=cobweb] Corta 1000 telarañas en las cuevas del pantano
-findinefficientfeather=[item=inefficientfeather] Encuentra una "Pluma ineficiente"
+findinefficientfeather=[item=inefficientfeather] Encuentra una pluma ineficiente
 eatcoconut=[item=coconut] Encuentra y come un coco
-craftpalmfurniture=[item=palmbench] Fabrica un mueble de palmera en la "Mesa de carpintería"
+craftpalmfurniture=[item=palmbench] Fabrica un mueble de palmera en la mesa de carpintería
 smashvases=[item=vase] Destroza 30 vasijas
 equipsettlerquartz=[item=quartzchestplate] Equipa a uno de tus colonos con un conjunto de armadura completo de cuarzo
 findcavelingoasis=[mob=sandstonecaveling] Encuentra el oasis chaneque
@@ -8360,9 +8360,9 @@ oneshotskeleton=[mob=ancientskeleton] Mata a un esqueleto de un solo golpe en la
 findtemplebiome=[mob=sageandgrit] Encuentra cómo bajar aún más...
 findsecretpainting=[item=paintingelder] Encuentra la pintura secreta y róbala
 defeatoldnemesis=[mob=fallenwizard] Derrota a tu antiguo némesis
-craftfallenaltar=[item=fallenaltar] Fabrica un "Altar corrupto"
+craftfallenaltar=[item=fallenaltar] Fabrica un altar corrupto
 freecapturedmage=[mob=magehuman] Encuentra y libera al mago capturado
-upgradealchemytable=[item=voidalchemytable] Mejora tu "Mesa de alquimia" y conviértela en una "Mesa de alquimia del vacío"
+upgradealchemytable=[item=voidalchemytable] Mejora tu mesa de alquimia y conviértela en una mesa de alquimia del vacío
 findvoidwizardchamber=[mob=voidwizard] Encuentra la cámara del Mago del Vacío
 defeatpirateswhileonboat=[item=woodboat] Derrota a 5 piratas mientras navegas
 freecapturedstylist=[item=stylishflower] Encuentra y libera a la estilista capturada
@@ -8421,20 +8421,20 @@ blockingexit=§aAlgo está bloqueando la salida. Intenta entrar por otro lugar
 blockingliquid=§aUn líquido está bloqueando la salida. Intenta entrar por otro lugar
 recentdeath=Muerte reciente
 bosssummon=§b¡Se ha invocado a "<name>"!
-bossawoke=§b¡"<name>" despertó!
-bossdefeat=§b¡"<name>" ha caído!
+bossawoke=§b¡<name> despertó!
+bossdefeat=§b¡<name> ha caído!
 bossapproaching=§bUn enemigo poderoso se acerca...
 bossportal=§bUn portal apareció en la entrada
 bossportalnorth=§bUn portal se ha abierto al norte en la incursión
 bossattempts=Intentos restantes: <number>
-epescape=§b¡"El Guardián del Mal" se escapó por culpa de la luz!
+epescape=§b¡El Guardián del Mal se escapó por culpa de la luz!
 bossmissingitem=§aFalta el objeto de activación
 staircaseopening=§iUna escalera oculta se está abriendo...
 cannotsummonhere=§aNo se puede invocar aquí
 cannotsummoninincursion=§aNo se puede invocar en una incursión
 cannotsummoncomplete=§aEsta incursión ya fue completada
 cannotsummonnow=§aNo se puede invocar ahora mismo
-hastobeinpiratevillage=§aSolo puedes usar esto en una Aldea Pirata
+hastobeinpiratevillage=§aSolo puedes usar esto en una aldea pirata
 settlerhungrywarning1=§b<settler> se irá de "<settlement>" si pasa hambre por mucho tiempo
 settlerhungrywarning2=§b<settler> pronto se irá de "<settlement>" porque tiene hambre
 settlerhungryleft=§9<settler> se fue de "<settlement>" porque tenía mucha hambre
