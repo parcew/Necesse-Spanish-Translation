@@ -15,7 +15,7 @@
 [lang]
 localname=Español
 engname=Spanish
-credits=\nMantenimiento actual:\n- Parcew\n\nColaboradores:\n- ElCabe99\n- Specthrum\n- Zancudo\n- CharminManReal\n- Artyom Koptec#9403\n- Lord Degurechaff\n- Sombra#7210\n- Mehtronx#1868\n- Tibu#1571\n- Sedash#0736\n- Arugerdev
+credits=\nMantenimiento actual: Parcew\n\nColaboradores:\nElCabe99, Specthrum, Zancudo\nCharminManReal, Artyom Koptec#9403\nLord Degurechaff, Sombra#7210\nMehtronx#1868, Tibu#1571\nSedash#0736, Arugerdev
 
 // Símbolos extra que se cargarán en la fuente al usar este idioma
 // Lo siguiente es solo un ejemplo del alfabeto inglés
@@ -5086,7 +5086,7 @@ potionseller=Vendedor de pociones
 potionseller_desc=<name> siempre prepara una poción de más para quien la necesite. Tendrá una poción aleatoria a la venta por cada nivel de calidad de vida por encima de "Baja". Su selección cambiará cada día
 potionsellercurrent=Pociones disponibles en la tienda: <number>
 snackmaster=Maestro de los aperitivos
-snackmaster_desc=<name> siempre lleva algún aperitivo en los bolsillos, ¡y le encanta compartir! De vez en cuando lanzará comida a otros colonos cercanos. Al principio lo hará cada <time>, y la frecuencia aumentará un <percent> por cada nivel de calidad de vida. Lanzará comida de calidad "Simple" con un nivel de calidad de vida <simple>, de calidad "Fino" con <fine> y de calidad "Gourmet" con <gourmet>
+snackmaster_desc=<name> siempre lleva algún aperitivo en los bolsillos, ¡y le encanta compartir! De vez en cuando lanzará comida a otros colonos cercanos. Al principio lo hará cada <time>, y la frecuencia aumentará un <percent> por cada nivel de calidad de vida. Lanzará comida de calidad "Simple" con una calidad de vida "<simple>", de calidad "Fino" con "<fine>" y de calidad "Gourmet" con "<gourmet>"
 snackmaster_effect=Lanza comida de calidad <quality> cada <time>
 furnitureenthusiast=Entusiasta de <type>
 furnitureenthusiast_desc=A <name> le encanta el aroma fresco de <type> por las mañanas. Recibirá una bonificación de felicidad cuando tenga muchos muebles de <type> en su habitación
