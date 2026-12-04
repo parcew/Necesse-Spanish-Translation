@@ -110,6 +110,14 @@ Si encuentras errores de traducción, inconsistencias o cualquier aspecto que pu
 
 ¡Todos los comentarios y sugerencias son bienvenidos!
 
+## Ayuda a traducir Necesse
+
+¿Quieres mejorar Necesse en tu propio idioma o crear una nueva traducción?
+
+Consulta la [guía oficial de traducción](https://steamcommunity.com/app/1169040/discussions/0/4345408777056877000/) para saber cómo empezar.
+
+¡Cada contribución ayuda a que Necesse sea más accesible para jugadores de todo el mundo!
+
 ## Aviso legal
 
 Este es un proyecto comunitario no oficial. Necesse y su contenido original pertenecen a sus respectivos creadores.
