@@ -2962,7 +2962,7 @@ placetip=Se puede colocar
 tabledecorationtip=Decoración de mesa
 windowplacetip=Se puede colocar en las paredes para hacer una ventana
 waterplacetip=Se puede colocar en el agua
-bedtip=Funciona como punto de reaparición al usarla
+bedtip=Permite establecer un punto de reaparición
 seedtip=Se puede plantar en tierras de cultivo
 flowertip=Se puede colocar en macetas
 wildflowertip=Se puede colocar en macetas o en suelos naturales
@@ -5289,7 +5289,7 @@ lifepartner=Pareja
 lifepartner_desc=<settler> recibe una bonificación de felicidad por mantener una relación amorosa con <partner>
 settlerlifepartner_desc=<settler> mantiene una relación amorosa con <partner>. Cada uno recibirá una bonificación de felicidad por vivir en la misma habitación
 warndating1=Eres la **pareja** de otro colono.
-warndating2=Si empiezas a salir con <settlername>, se reiniciará tu relación con tu **pareja** actual.
+warndating2=Si empiezas a salir con <settlername>, terminará la relación con tu **pareja** actual.
 warndatingtakensettler=Estás a punto de empezar a salir con <settlername>, que mantiene una relación con <partnername>. Si llegas a ser **pareja** de <settlername>, la relación entre <settlername> y <partnername> terminará.
 confirmdating1=Vas a empezar a salir con <settlername>.
 confirmdating2=Avanzar en la relación hará que, con el tiempo, te conviertas en su **pareja**.
@@ -5420,10 +5420,10 @@ honestfarmer2_declineplaceobjectbutton=Ahora mismo no tengo tiempo para eso, <se
 
 honestfarmer2_placeobjectacceptedchat1=¡Es increíble, <name>!
 honestfarmer2_placeobjectacceptedchat2=Puedes fabricar <object> en <workstation>
-honestfarmer2_placeobjectacceptedchat3=¡Luego solo tienes que colocarlo donde quieras! ¡Pero asegúrate de que yo esté allí para verlo!
+honestfarmer2_placeobjectacceptedchat3=¡Luego solo tienes que colocarlo en nuestro asentamiento! ¡Pero asegúrate de que yo esté allí para verlo!
 
 honestfarmer2_craftandplaceobjecttip1=¡<name>! Creo que puedes fabricar <object> en <workstation>
-honestfarmer2_craftandplaceobjecttip2=¡Luego solo tienes que colocarlo donde quieras! ¡Pero asegúrate de que yo esté allí para verlo!
+honestfarmer2_craftandplaceobjecttip2=¡Luego solo tienes que colocarlo en nuestro asentamiento! ¡Pero asegúrate de que yo esté allí para verlo!
 honestfarmer2_craftandplaceobjecttip3=Y recuerda, <name>: tengo que estar en tu Grupo de aventura cuando lo coloques
 
 honestfarmer2_objectcraftedchat=¡Vaya, qué buena pinta tiene <object>, <name>!
@@ -6949,7 +6949,7 @@ settlement=Asentamiento
 settlementsurface=Solo en la superficie
 pvpandteams=JcJ y equipos
 adventurepartyleftnofood=§a<name> dejó el grupo de aventura porque le faltaba comida
-adventurepartyleftrecall=§a<name> volvió al punto de reaparición porque tenía poca vida
+adventurepartyleftrecall=§a<name> volvió a su asentamiento porque tenía poca vida
 confiureadventureparty=Configurar grupo de aventura
 adventureparty=Grupo de aventura
 adventurepartytip=Los miembros del grupo aumentan ligeramente la frecuencia de aparición de enemigos y la vida de los jefes
@@ -7130,7 +7130,7 @@ stylistshirtcolor=Color de camisa
 stylistshoescolor=Color de zapatos
 stylistreset=Reiniciar
 stylistrandom=Aleatorio
-brokerwantpawn=Quiero empeñar algunos objetos
+brokerwantpawn=Quiero vender algunos objetos
 brokerprofit=Ganancia:
 brokervalue=Valor: <value>
 brokerconfirmsell=¿Vender los objetos y perder <value> de ganancia potencial?
@@ -7220,7 +7220,7 @@ slottakefull=Tomar entero
 slottakeone=Tomar uno
 slotdrop=Soltar
 inventoryquickstack=Guardar rápido
-inventoryquickstackinfo=Guardarás objetos iguales en el almacenamiento. Usa <key> para excluir objetos del guardado rápido
+inventoryquickstackinfo=Guarda solo objetos que ya haya en este almacenamiento. Usa <key> para excluir objetos del guardado rápido
 inventoryrestock=Reabastecer
 inventorylootall=Tomar todo
 inventorytransferall=Guardar todo
@@ -7706,7 +7706,7 @@ wireedit=Editar cableado
 shiftmoreinfo=Mantén SHIFT para obtener más información
 restocktip=Reabastecerse de cofres cercanos
 quickstacktip=Guardar rápido en cofres cercanos
-quickstacktipinfo=Guardarás objetos iguales en los cofres cercanos. Usa <key> para excluir objetos del guardado rápido
+quickstacktipinfo=Guarda objetos en los cofres cercanos que ya los contengan. Usa <key> para excluir objetos del guardado rápido
 sorttip=Ordenar inventario
 sorttipinfo=Usa <key> para excluir objetos al ordenar
 
@@ -7809,12 +7809,12 @@ selectachest=Interactúa con un <chesticons> cofre
 addtosettlementstorage=Añade un <chesticons> cofre al almacenamiento del asentamiento
 putfoodinsettlementstorage=Pon <foodicons> comida en un cofre añadido al almacenamiento del asentamiento
 defeatmob=Derrota a <mob>
-evilsprotectortip=Invocado de noche usando un <mysteriousportal>
+evilsprotectortip=Invocado de noche en la superficie usando un <mysteriousportal>
 queenspidertip=Invocada en las cuevas de la tundra destruyendo o usando un <royalegg>
 voidwizardtip=Se le enfrenta en el segundo piso de la Mazmorra del Vacío. Puedes encontrar la Mazmorra fabricando un <dungeonmap>
 chieftaintip=Se le enfrenta en las cuevas de las llanuras usando una <boneoffering> en el <chieftainspedestal>
 swampguardiantip=Invocado en las cuevas del pantano usando un <spikedfossil>
-ancientvulturetip=Invocado en las cuevas del desierto destruyendo o usando una <ancientstatue>
+ancientvulturetip=Invocado al romper un tótem ancestral en las cuevas del desierto o usar una <ancientstatue> en el desierto
 piratecaptaintip=Se encuentra en las aldeas piratas. Puedes encontrar una fabricando un <piratemap>
 reapertip=Invocado en las cuevas profundas del bosque usando una <shadowgate>
 cryoqueentip=Invocada en las cuevas profundas de la tundra usando una <icecrown>
@@ -8346,7 +8346,7 @@ gathermushrooms=[item=mushroom] Reúne 30 hongos en el pantano
 cutswampthorns=[item=thorns] Corta 200 espinas en las cuevas del pantano
 craftivytool=[item=ivypickaxe] Fabrica un hacha, pico o pala de hiedra
 partyinswampcaves=[mob=human] Explora las cuevas del pantano con 2 o más colonos en tu grupo de aventura
-enchantandequipset=[item=enchantingscroll] Equipa un conjunto de armadura completamente encantado mientras exploras las cuevas del pantano
+enchantandequipset=[item=enchantingscroll] Lleva equipado un conjunto de armadura completamente encantado mientras exploras las cuevas del pantano
 craftdecayingleaf=[item=decayingleaf] Fabrica una hoja en descomposición
 cutswampcobweb=[item=cobweb] Corta 1000 telarañas en las cuevas del pantano
 findinefficientfeather=[item=inefficientfeather] Encuentra una pluma ineficiente
