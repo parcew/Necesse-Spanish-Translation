@@ -7896,6 +7896,7 @@ onlyinmenu=Cannot be done in-game
 vsync=Enable VSync
 smoothlight=Smooth lighting
 fogofwarclouds=Fog of war clouds
+roundedparticlelights=Rounded particle lights
 perffocus=Save performance on focus loss
 wavygrass=Wavy grass
 densegrass=Dense grass
