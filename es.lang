@@ -4127,7 +4127,7 @@ magetalk5=¡Las armas poderosas necesitan encantamientos!
 magetalk6=Los encantamientos pueden aumentar mucho las estadísticas
 magetalk7=¡Puedo ayudarte a encantar objetos, o puedes visitar mi tienda!
 
-piratetalk1=A veces pienso en el mar y lo echo de menos
+piratetalk1=A veces pienso en el mar y lo extraño
 piratetalk2=¿Tienes algo de ron de sobra?
 piratetalk3=¿Ya encontraste algún tesoro?
 piratetalk4=He perdido mi candado, ¿lo tienes tú?
@@ -5258,7 +5258,7 @@ persistent_effect=Golpes mortales que puede resistir: <value>
 bodyguard=Guardaespaldas
 bodyguard_desc=<name> tiene un instinto protector. Se pondrá en peligro para proteger a sus amigos. Cuando un colono cercano esté a punto de recibir un golpe, podrá interponerse con una probabilidad del <chance> para recibirlo en su lugar y sufrirá menos daño. Tanto esa probabilidad como la reducción de daño aumentan un <percent> por cada nivel de calidad de vida
 bodyguard_effect=<chance> de probabilidad de recibir un golpe en lugar de un colono cercano
-mastercrafter=Maestro artesano
+mastercrafter=Maestro fabricante
 mastercrafter_desc=<name> ha fabricado tantos objetos que podría hacerlo incluso mientras duerme. En las estaciones de fabricación, podrá fabricar simultáneamente un objeto adicional por cada nivel de calidad de vida, en el mismo tiempo que tarda en fabricar uno
 mastercrafter_effect=Objetos fabricados a la vez: <value>
 comedian=Comediante
@@ -5325,7 +5325,7 @@ settlerromancedialogue2=¡No puedo creer que esté saliendo con <partner>! Solo 
 settlerromancedialogue3=Je, una vez <partner> me despertó con un pedito de lo más tierno. Fue adorable :heart:
 settlerromancedialogue4=<partner> dice que debo mejorar mi higiene personal. ¡Pero si ya me ducho una vez a la semana!
 settlerromancedialogue5=Dicen que el amor no conoce límites... ¡Pero ayer <partner> le dio un mordisco a mi taco de pescado sin siquiera preguntar!
-settlerromancedialogue6=Ay... Echo de menos a <partner>... :heart:
+settlerromancedialogue6=Ay... Extraño a <partner>... :heart:
 settlerromancedialogue7=<partner> me despertó con el desayuno esta mañana... Es una persona increíble, ¿sabes? :heart:
 settlerromancedialogue8=¿Sabes quién sabe bailar? ¡<partner>! La verdad es que a veces me cuesta seguirle el ritmo :heart:
 settlerromancedialogue9=Una vez <partner> me llevó a volar cometas. ¡Ahora no me canso de hacerlo!
@@ -5523,7 +5523,7 @@ honestfarmer_visitbiomeacceptedchat1=Sabía que podía contar contigo, <name> :h
 honestfarmer_visitbiomeacceptedchat2=¡Cualquier **Aldea** me sirve!
 honestfarmer_visitbiomeacceptedchat3=Recuerda que puedes fabricar <map> en <workstation>
 
-honestfarmer_visitbiometip1=¡Estoy deseando ver la gran ciudad, <name>!
+honestfarmer_visitbiometip1=¡Tengo muchas ganas de ver la gran ciudad, <name>!
 honestfarmer_visitbiometip2=Por si no conoces ninguna **Aldea** cercana...
 honestfarmer_visitbiometip3=Entonces puedes fabricar <map> en <workstation>
 honestfarmer_visitbiometip4=Cuando estemos en la **Aldea**, estaría bien que nos sentáramos en algún sitio a hablar... :heart:
@@ -5826,7 +5826,7 @@ aspiringhero_declinedbreakupchat2=¡Incluso un héroe tan grandioso como tú nec
 aspiringhero1_relationshipchat1=¡Pero si es mi fiel escudero, <name>!
 aspiringhero1_relationshipchat2=Hoy estás absolutamente impresionante :heart:
 
-aspiringhero2_relationshipchat1=¡<name>! ¡Este caballero está deseando vivir aventuras!
+aspiringhero2_relationshipchat1=¡<name>! ¡Este caballero tiene muchas ganas de vivir aventuras!
 aspiringhero2_relationshipchat2=Prométeme que saldremos ahí fuera pronto, ¿sí? :heart:
 
 aspiringhero3_relationshipchat1=Oye, ¿<name>?
@@ -5835,7 +5835,7 @@ aspiringhero3_relationshipchat3="¡Sir Roncalot!"
 aspiringhero3_relationshipchat4=¿Lo entiendes, <name>? ¿SIR RONCALOT? Ja, qué gracia tengo :heart:
 
 aspiringhero_relationshipnight1=¡Argh! ¡Ya me he despertado! ¿Qué pasa, <name>? ¡¿DRAGONES?!
-aspiringhero_relationshipnight2=Ah, ¿no es nada? ¿Solo echabas de menos a tu caballero favorito?
+aspiringhero_relationshipnight2=Ah, ¿no es nada? ¿Solo extrañabas a tu caballero favorito?
 aspiringhero_relationshipnight3=Bueno, ¿y si te acurrucas conmigo en la cama, <name>? :heart:
 
 // Aspirante a héroe - conversaciones de pareja según los jefes derrotados
@@ -6208,7 +6208,7 @@ wealthisall2_itemgiven2=Gracias por esto... :heart:
 wealthisall2_itemgiven3=Empiezo a pensar que quizá vas en serio con lo nuestro
 wealthisall2_itemgiven4=¡Vuelve pronto!
 
-wealthisall2_giveitemcompletedbutton=¡Ya te echo de menos, <settlername>!
+wealthisall2_giveitemcompletedbutton=¡Ya te extraño, <settlername>!
 
 wealthisall2_giveitemcompletedchat=Ya somos dos, <name> :heart:
 
@@ -6365,13 +6365,13 @@ wealthisall_ascendedwizard3=¡Si quieres mi opinión, este tipo está pasando po
 // La riqueza lo es todo - conversaciones de beso
 wealthisall_kisschat1=Eres pura perfección, <name> :heart:
 wealthisall_kisschat2=El mejor regalo, un beso tuyo :heart:
-wealthisall_kisschat3=Te he echado de menos, <name> :heart:
+wealthisall_kisschat3=Te extrañé, <name> :heart:
 
 // La riqueza lo es todo - conversaciones de regalos
 wealthisall_giftfood1=No soy chef, <name>, ¡pero tienes que probar lo que he preparado: <item>!
 wealthisall_giftfood2=Si te encanta tanto como yo te quiero a ti...
 wealthisall_giftfood3=Entonces te espera todo un festín :heart:
-wealthisall_giftfoodaccept=Estoy deseándolo, <settlername> :heart:
+wealthisall_giftfoodaccept=No veo la hora, <settlername> :heart:
 
 wealthisall_giftpotion1=Nunca se tienen demasiadas pociones, <name>, mi amor :heart:
 wealthisall_giftpotion2=Así que, por favor, llévate <item> contigo
@@ -7721,7 +7721,7 @@ praisethemoonspeakfailed=No pasa nada...
 praisethemooninteracttip1=Contemplar el sol
 praisethemooninteracttip2=palidece en comparación
 praisethemooninteracttip3=con contemplar la luna.
-praisethemooninteracttip4=Pues ¿puede haber verdadera luz
+praisethemooninteracttip4=¿Acaso puede haber verdadera luz
 praisethemooninteracttip5=sin la oscuridad?
 SAME_TRANSLATION:freyastatueplaque1="Freya"
 freyastatueplaque2=Supervisora de control de calidad
@@ -7897,7 +7897,7 @@ onlyinmenu=No se puede hacer durante la partida
 vsync=Habilitar VSync
 smoothlight=Iluminación suave
 fogofwarclouds=Nubes de niebla de guerra
-MISSING_TRANSLATION:roundedparticlelights=Rounded particle lights
+roundedparticlelights=Luces de partículas redondeadas
 perffocus=Ahorrar recursos en segundo plano
 wavygrass=Hierba ondulante
 densegrass=Hierba densa
